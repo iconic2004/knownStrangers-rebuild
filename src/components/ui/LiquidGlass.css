@@ -1,0 +1,134 @@
+.liquid-glass-btn {
+    width: 40px;
+    height: 40px;
+    border-radius: 9999px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    cursor: pointer;
+    isolation: isolate;
+
+    transform: translate3d(0, 0, 0) rotate(0deg);
+    transform-origin: center center;
+    will-change: transform;
+
+    border: 1px solid rgba(255, 255, 255, .35);
+    background:
+        radial-gradient(circle at 30% 25%, rgba(255, 255, 255, .55), transparent 35%),
+        linear-gradient(135deg, rgba(255, 255, 255, .22), rgba(255, 255, 255, .08));
+    backdrop-filter: blur(26px) saturate(180%);
+    -webkit-backdrop-filter: blur(26px) saturate(180%);
+    box-shadow:
+        0 12px 35px rgba(0, 0, 0, .18),
+        inset 0 1px rgba(255, 255, 255, .65),
+        inset 0 -10px 18px rgba(255, 255, 255, .05);
+    transition:
+        transform .45s cubic-bezier(.22, 1, .36, 1),
+        box-shadow .45s,
+        filter .35s ease;
+}
+
+.liquid-glass-btn::before,
+.liquid-glass-capsule::before {
+    content: "";
+    position: absolute;
+    inset: 1px;
+    border-radius: inherit;
+    background:
+        linear-gradient(135deg, rgba(255, 255, 255, .32), transparent 45%),
+        linear-gradient(180deg, rgba(255, 255, 255, .12), rgba(255, 255, 255, .04));
+    pointer-events: none;
+    z-index: 1;
+}
+
+.liquid-glass-btn::after,
+.liquid-glass-capsule::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background:
+        radial-gradient(circle at var(--pointer-x, 50%) var(--pointer-y, 50%), rgba(255, 255, 255, .24), transparent 38%),
+        radial-gradient(circle at 15% 15%, rgba(255, 255, 255, .22), transparent 34%);
+    opacity: .85;
+    pointer-events: none;
+    mix-blend-mode: screen;
+    z-index: 0;
+}
+
+.lg-icon {
+    position: absolute;
+    inset: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 3;
+
+    transform-origin: center center;
+    will-change: transform;
+}
+
+.lg-highlight {
+    position: absolute;
+    top: 3px;
+    left: 8px;
+    right: 8px;
+    height: 18px;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, .9), transparent);
+    border-radius: 9999px;
+    filter: blur(6px);
+    z-index: 2;
+}
+
+.lg-glow {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at var(--x, 50%) var(--y, 50%), rgba(255, 255, 255, .3), transparent 46%);
+    transition: background .08s linear;
+    z-index: 1;
+}
+
+.lg-icon {
+    position: relative;
+    z-index: 3;
+    color: #111;
+    display: flex;
+}
+
+/* ================= CAPSULE ================= */
+
+.liquid-glass-capsule {
+    position: relative;
+    display: flex;
+    align-items: center;
+    border-radius: 9999px;
+    overflow: hidden;
+    isolation: isolate;
+
+    backdrop-filter: blur(90px) saturate(320%);
+    -webkit-backdrop-filter: blur(90px) saturate(320%);
+
+    background: rgba(255, 255, 255, .18);
+    border: 1px solid rgba(255, 255, 255, .28);
+
+    box-shadow:
+        inset 0 1px rgba(255, 255, 255, .75),
+        inset 0 -1px rgba(255, 255, 255, .15),
+        0 12px 40px rgba(0, 0, 0, .18),
+        0 2px 8px rgba(255, 255, 255, .12);
+}
+
+.lg-content {
+    position: relative;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}

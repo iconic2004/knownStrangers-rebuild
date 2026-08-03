@@ -1,0 +1,383 @@
+{
+  "products": [
+    {
+      "id": "prod-1",
+      "slug": "puyma-tshirt",
+      "name": "Puyma Oversized T-Shirt",
+      "price": 4500,
+      "comparePrice": 5500,
+      "category": "T-Shirts",
+      "collections": ["new-arrivals", "basics"],
+      "badge": "New",
+      "stock": 15,
+      "featured": true,
+      "status": "published",
+      "displayOrder": 1,
+      "images": [
+        "/images/products/demo.webp",
+        "/images/products/demo3.webp",
+        "/images/products/demo2.webp",
+        "/images/products/demo.webp"
+      ],
+      "sizes": [
+        { "name": "XXXS", "stock": 2 },
+        { "name": "XXS", "stock": 2 },
+        { "name": "XS", "stock": 2 },
+        { "name": "S", "stock": 3 },
+        { "name": "M", "stock": 2 },
+        { "name": "L", "stock": 2 },
+        { "name": "XL", "stock": 1 },
+        { "name": "XXL", "stock": 1 },
+        { "name": "XXXL", "stock": 0 }
+      ],
+      "details": [
+        "100% Cotton Terry",
+        "260 GSM Heavyweight Fabric",
+        "Premium Screen Print",
+        "Oversized Fit",
+        "Made in India"
+      ],
+      "description": "The Puyma T-Shirt combines heavyweight cotton with premium screen printing to create a clean oversized silhouette made for everyday wear.",
+      "washcare": [
+        "Machine wash cold",
+        "Wash inside out",
+        "Do not bleach",
+        "Do not tumble dry",
+        "Iron inside out"
+      ],
+      "shipping": [
+        "Dispatch within 24–48 Hours",
+        "Free Shipping Across India",
+        "Easy 7-Day Exchange"
+      ],
+      "sku": "KS-PUYMA-01",
+      "tags": ["Tee", "Heavyweight", "Oversized"],
+      "seoTitle": "Puyma Oversized T-Shirt | Known Strangers Streetwear",
+      "seoDescription": "Shop the Puyma Oversized T-Shirt in 260 GSM heavyweight cotton. Premium Indian streetwear with a bold, trendsetting look.",
+      "seoKeywords": "puyma tee, oversized tshirt, heavyweight cotton, known strangers, streetwear india",
+      "ogImage": "/images/products/demo.webp",
+      "canonicalUrl": "https://knownstrangers.in/products/puyma-tshirt",
+      "metaRobots": "index, follow"
+    },
+    {
+      "id": "prod-2",
+      "slug": "known-tee-black",
+      "name": "Known Tee (Black)",
+      "price": 1999,
+      "comparePrice": 2499,
+      "category": "T-Shirts",
+      "collections": ["basics"],
+      "badge": "Popular",
+      "stock": 10,
+      "featured": true,
+      "status": "published",
+      "displayOrder": 2,
+      "images": [
+        "/images/products/img.jpg",
+        "/images/products/back--improved.png",
+        "/images/products/demo2.webp",
+        "/images/products/demo3.webp"
+      ],
+      "sizes": [
+        { "name": "S", "stock": 3 },
+        { "name": "M", "stock": 4 },
+        { "name": "L", "stock": 3 }
+      ],
+      "details": ["100% French Terry Cotton", "240 GSM", "High Density Print"],
+      "description": "Iconic black streetwear tee with minimal custom print branding.",
+      "washcare": ["Machine wash cold", "Iron inside out"],
+      "shipping": ["Free express shipping"],
+      "sku": "KS-TEE-BLK",
+      "tags": ["Black", "Tee"],
+      "seoTitle": "Known Tee Black | Known Strangers",
+      "seoDescription": "Buy the iconic Known Tee in black. 240 GSM French Terry Cotton.",
+      "seoKeywords": "black tee, streetwear, known strangers",
+      "ogImage": "/images/products/img.jpg",
+      "canonicalUrl": "https://knownstrangers.in/products/known-tee-black",
+      "metaRobots": "index, follow"
+    },
+    {
+      "id": "prod-3",
+      "slug": "known-tee-white",
+      "name": "Known Tee (White)",
+      "price": 1999,
+      "comparePrice": 2499,
+      "category": "T-Shirts",
+      "collections": ["basics"],
+      "badge": "Sold Out",
+      "stock": 0,
+      "featured": false,
+      "status": "published",
+      "displayOrder": 3,
+      "images": [
+        "/images/products/back--improved.png",
+        "/images/products/img.jpg",
+        "/images/products/demo.webp",
+        "/images/products/demo3.webp"
+      ],
+      "sizes": [
+        { "name": "S", "stock": 0 },
+        { "name": "M", "stock": 0 },
+        { "name": "L", "stock": 0 }
+      ],
+      "details": ["100% Organic Cotton", "240 GSM"],
+      "description": "Clean white essential oversized tee.",
+      "washcare": ["Machine wash cold"],
+      "shipping": ["Dispatch in 24h"],
+      "sku": "KS-TEE-WHT",
+      "tags": ["White", "Tee"],
+      "seoTitle": "Known Tee White | Known Strangers",
+      "seoDescription": "Clean white essential oversized tee.",
+      "seoKeywords": "white tee, streetwear",
+      "ogImage": "/images/products/back--improved.png",
+      "canonicalUrl": "https://knownstrangers.in/products/known-tee-white",
+      "metaRobots": "index, follow"
+    }
+  ],
+  "collections": [
+    {
+      "id": "col-1",
+      "slug": "new-arrivals",
+      "name": "New Arrivals",
+      "description": "Fresh drops and latest streetwear releases.",
+      "image": "/images/products/demo.webp",
+      "featured": true
+    },
+    {
+      "id": "col-2",
+      "slug": "basics",
+      "name": "Essential Basics",
+      "description": "Timeless heavy silhouettes for daily wear.",
+      "image": "/images/products/img.jpg",
+      "featured": true
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-1092",
+      "customer": {
+        "name": "Aarav Sharma",
+        "email": "aarav.sharma@example.com",
+        "phone": "+91 98765 43210"
+      },
+      "shippingAddress": {
+        "street": "42 Horizon Heights, Golf Course Road",
+        "city": "Gurugram",
+        "state": "Haryana",
+        "pincode": "122002",
+        "country": "India"
+      },
+      "items": [
+        {
+          "productId": "prod-1",
+          "name": "Puyma Oversized T-Shirt",
+          "size": "L",
+          "price": 4500,
+          "quantity": 1,
+          "image": "/images/products/demo.webp"
+        }
+      ],
+      "totalAmount": 4500,
+      "paymentStatus": "Paid",
+      "shippingStatus": "Shipped",
+      "trackingNumber": "AWB-98321049",
+      "createdAt": "2026-08-02T14:30:00Z",
+      "timeline": [
+        { "status": "Pending", "timestamp": "2026-08-02T14:30:00Z", "note": "Order placed by customer" },
+        { "status": "Confirmed", "timestamp": "2026-08-02T14:35:00Z", "note": "Payment verified" },
+        { "status": "Packed", "timestamp": "2026-08-02T16:10:00Z", "note": "Packed in premium KS gift box" },
+        { "status": "Shipped", "timestamp": "2026-08-03T09:15:00Z", "note": "Handed over to BlueDart (AWB-98321049)" }
+      ]
+    },
+    {
+      "id": "ORD-1093",
+      "customer": {
+        "name": "Ananya Roy",
+        "email": "ananya.roy@example.com",
+        "phone": "+91 98123 99887"
+      },
+      "shippingAddress": {
+        "street": "15 Park Street, Flat 4B",
+        "city": "Kolkata",
+        "state": "West Bengal",
+        "pincode": "700016",
+        "country": "India"
+      },
+      "items": [
+        {
+          "productId": "prod-2",
+          "name": "Known Tee (Black)",
+          "size": "M",
+          "price": 1999,
+          "quantity": 2,
+          "image": "/images/products/img.jpg"
+        }
+      ],
+      "totalAmount": 3998,
+      "paymentStatus": "Paid",
+      "shippingStatus": "Packed",
+      "trackingNumber": "AWB-77123982",
+      "createdAt": "2026-08-03T11:20:00Z",
+      "timeline": [
+        { "status": "Pending", "timestamp": "2026-08-03T11:20:00Z", "note": "Order received" },
+        { "status": "Confirmed", "timestamp": "2026-08-03T11:22:00Z", "note": "UPI payment confirmed" },
+        { "status": "Packed", "timestamp": "2026-08-03T15:00:00Z", "note": "Order packed" }
+      ]
+    }
+  ],
+  "customers": [
+    {
+      "id": "cust-1",
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@example.com",
+      "phone": "+91 98765 43210",
+      "totalSpend": 4500,
+      "ordersCount": 1,
+      "notes": "VIP customer - Prefers express courier",
+      "addresses": ["42 Horizon Heights, Golf Course Road, Gurugram, 122002"],
+      "wishlist": ["prod-2"]
+    },
+    {
+      "id": "cust-2",
+      "name": "Ananya Roy",
+      "email": "ananya.roy@example.com",
+      "phone": "+91 98123 99887",
+      "totalSpend": 3998,
+      "ordersCount": 1,
+      "notes": "Requested extra stickers",
+      "addresses": ["15 Park Street, Flat 4B, Kolkata, 700016"],
+      "wishlist": ["prod-1"]
+    }
+  ],
+  "siteContent": {
+    "announcements": [
+      { "id": "ann-1", "text": "FREE SHIPPING ACROSS INDIA ON ALL ORDERS", "active": true },
+      { "id": "ann-2", "text": "NEW DROP 01 LIVE NOW - LIMITED QUANTITIES", "active": true }
+    ],
+    "hero": {
+      "image": "/images/hero-cta.png",
+      "videoUrl": "",
+      "productUrl": "/products/puyma-tshirt",
+      "title": "DROP 01 - KNOWN STRANGERS",
+      "subtitle": "Timeless heavyweight streetwear crafted in India.",
+      "buttonText": "Shop now"
+    },
+    "stories": [
+      {
+        "id": "story-1",
+        "image": "/stories/drop-01.jpg",
+        "title": "DROP 01",
+        "subtitle": "Known Strangers Latest Collection",
+        "button": "Shop Now",
+        "href": "/products/puyma-tshirt",
+        "duration": 5000
+      },
+      {
+        "id": "story-2",
+        "image": "/stories/drop-video.mp4",
+        "title": "DROP 02",
+        "subtitle": "Known Strangers Behind The Scenes",
+        "button": "Watch Video",
+        "href": "/about-us",
+        "duration": 8000
+      }
+    ],
+    "homepageSections": [
+      { "id": "hero", "name": "Hero Banner", "enabled": true },
+      { "id": "latestDrop", "name": "Latest Drop", "enabled": true },
+      { "id": "featuredCarousel", "name": "Featured Carousel", "enabled": true },
+      { "id": "products", "name": "Product Grid", "enabled": true },
+      { "id": "terms", "name": "Brand Statement", "enabled": true }
+    ],
+    "aboutPage": {
+      "title": "About Us",
+      "subtitle": "Our Brand",
+      "section1Title": "Known Strangers",
+      "section1Text": "Known Strangers is a premium streetwear label born from the belief that every unforgettable story begins with someone the world doesn't know yet.",
+      "philosophyTitle": "Our Philosophy",
+      "philosophyText": "Everyone begins as a stranger. Before success. Before recognition. Before anyone knows your name."
+    },
+    "policies": {
+      "shipping": "Orders are dispatched within 24–48 business hours. Free express shipping across India on orders over ₹1,999.",
+      "return": "We offer a 7-day hassle-free exchange policy for sizing issues or defective items.",
+      "privacy": "Your privacy is paramount to us. We store minimal user data required for order fulfillment.",
+      "terms": "All products sold on Known Strangers are subject to availability and original manufacturing guarantees."
+    },
+    "contact": {
+      "whatsapp": "+91 98765 43210",
+      "instagram": "@knownstrangers.in",
+      "email": "knownstrangers26@gmail.com",
+      "phone": "+91 98765 43210"
+    }
+  },
+  "coupons": [
+    {
+      "id": "coup-1",
+      "code": "STRANGER10",
+      "type": "percentage",
+      "discountValue": 10,
+      "minOrderValue": 2000,
+      "expiry": "2026-12-31",
+      "usageLimit": 100,
+      "usageCount": 14,
+      "active": true
+    },
+    {
+      "id": "coup-2",
+      "code": "WELCOME500",
+      "type": "flat",
+      "discountValue": 500,
+      "minOrderValue": 3500,
+      "expiry": "2026-12-31",
+      "usageLimit": 50,
+      "usageCount": 8,
+      "active": true
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "productId": "prod-1",
+      "customerName": "Rohan M.",
+      "rating": 5,
+      "comment": "The fabric quality on the Puyma tee is insane! 260 GSM feels so premium.",
+      "status": "approved",
+      "featured": true,
+      "createdAt": "2026-08-01T10:00:00Z"
+    }
+  ],
+  "settings": {
+    "brandName": "Known Strangers",
+    "logo": "/images/Black-logo.svg",
+    "favicon": "/favicon.ico",
+    "supportEmail": "knownstrangers26@gmail.com",
+    "supportPhone": "+91 98765 43210",
+    "whatsappNumber": "919876543210",
+    "instagramUrl": "https://www.instagram.com/knownstrangers.in",
+    "shippingCharge": 100,
+    "freeShippingLimit": 1999,
+    "exchangeDays": 7,
+    "taxPercentage": 12,
+    "websiteAnnouncement": "FREE EXPRESS SHIPPING ON ORDERS OVER ₹1,999",
+    "defaultSeoTitle": "Known Strangers - Premium Streetwear Clothing Brand India",
+    "defaultSeoDescription": "Shop unisex premium Indian streetwear from Known Strangers."
+  },
+  "media": [
+    {
+      "id": "med-1",
+      "filename": "demo.webp",
+      "url": "/images/products/demo.webp",
+      "sizeBytes": 142000,
+      "mimeType": "image/webp",
+      "uploadedAt": "2026-08-01T08:00:00Z"
+    },
+    {
+      "id": "med-2",
+      "filename": "hero-cta.png",
+      "url": "/images/hero-cta.png",
+      "sizeBytes": 512000,
+      "mimeType": "image/png",
+      "uploadedAt": "2026-08-01T08:00:00Z"
+    }
+  ]
+}

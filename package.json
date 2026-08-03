@@ -1,0 +1,40 @@
+{
+  "name": "known-strangers",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "@gsap/react": "^2.1.2",
+    "@studio-freight/lenis": "^1.0.42",
+    "bcryptjs": "^3.0.3",
+    "clsx": "^2.1.1",
+    "cookie": "^2.0.1",
+    "gsap": "^3.15.0",
+    "jsonwebtoken": "^9.0.3",
+    "lenis": "^1.3.25",
+    "lucide-react": "^1.27.0",
+    "mongoose": "^9.9.1",
+    "next": "16.2.12",
+    "nodemailer": "^9.0.3",
+    "otp-generator": "^4.0.1",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "react-icons": "^5.7.0",
+    "resend": "^6.18.1",
+    "swiper": "^14.0.7",
+    "zod": "^4.4.3",
+    "zustand": "^5.0.14"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "babel-plugin-react-compiler": "1.0.0",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.12",
+    "tailwindcss": "^4"
+  }
+}
