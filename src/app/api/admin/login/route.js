@@ -1,32 +1,42 @@
 import { NextResponse } from "next/server";
-import { cookies } from "next/headers";
+import crypto from "crypto";
+import { setAdminCookie } from "@/lib/auth";
 
 export async function POST(req) {
+  let password;
+
   try {
-    const { password } = await req.json();
-    const expectedPassword = process.env.ADMIN_PASSWORD || "ksadmin123";
+    ({ password } = await req.json());
+  } catch {
+    return NextResponse.json(
+      { success: false, error: "Invalid request body" },
+      { status: 400 }
+    );
+  }
 
-    if (password === expectedPassword) {
-      const cookieStore = await cookies();
-      cookieStore.set("ks_admin_token", "authenticated_session_ks_991823", {
-        httpOnly: true,
-        secure: process.env.NODE_ENV === "production",
-        sameSite: "lax",
-        path: "/",
-        maxAge: 60 * 60 * 24 * 7, // 7 days
-      });
+  const expected = process.env.ADMIN_PASSWORD;
 
-      return NextResponse.json({ success: true, message: "Logged in successfully" });
-    }
+  if (!expected) {
+    console.error("ADMIN_PASSWORD is not set");
+    return NextResponse.json(
+      { success: false, error: "Admin login is not configured" },
+      { status: 500 }
+    );
+  }
 
+  // Constant-time compare so response timing does not reveal how much of
+  // the password was correct. Hash both sides first: timingSafeEqual throws
+  // on length mismatch, which would itself leak the password's length.
+  const submitted = crypto.createHash("sha256").update(String(password ?? "")).digest();
+  const target = crypto.createHash("sha256").update(expected).digest();
+
+  if (!crypto.timingSafeEqual(submitted, target)) {
     return NextResponse.json(
       { success: false, error: "Invalid admin password" },
       { status: 401 }
     );
-  } catch (error) {
-    return NextResponse.json(
-      { success: false, error: "Authentication failed" },
-      { status: 500 }
-    );
   }
+
+  await setAdminCookie();
+  return NextResponse.json({ success: true });
 }

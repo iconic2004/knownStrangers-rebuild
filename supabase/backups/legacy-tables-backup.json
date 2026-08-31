@@ -1,0 +1,424 @@
+{
+  "_note": "Backup of pre-existing tables before drop, taken 2026-08-31T11:02:05.560Z",
+  "store_settings": [
+    {
+      "id": true,
+      "settings": {
+        "logo": "/images/Black-logo.svg",
+        "favicon": "/favicon.ico",
+        "brandName": "Known Strangers",
+        "exchangeDays": 7,
+        "instagramUrl": "https://www.instagram.com/knownstrangers.in",
+        "supportEmail": "knownstrangers26@gmail.com",
+        "supportPhone": "+91 98765 43210",
+        "taxPercentage": 12,
+        "shippingCharge": 100,
+        "whatsappNumber": "919876543210",
+        "defaultSeoTitle": "Known Strangers - Premium Streetwear Clothing Brand India",
+        "freeShippingLimit": 1999,
+        "websiteAnnouncement": "FREE EXPRESS SHIPPING ON ORDERS OVER ₹1,999",
+        "defaultSeoDescription": "Shop unisex premium Indian streetwear from Known Strangers."
+      },
+      "content": {
+        "hero": {
+          "image": "/images/hero-cta.png",
+          "title": "DROP 01 - KNOWN STRANGERS",
+          "subtitle": "Timeless heavyweight streetwear crafted in India.",
+          "videoUrl": "",
+          "buttonText": "Shop now",
+          "productUrl": "/products/puyma-tshirt"
+        },
+        "contact": {
+          "email": "knownstrangers26@gmail.com",
+          "phone": "+91 98765 43210",
+          "whatsapp": "+91 98765 43210",
+          "instagram": "@knownstrangers.in"
+        },
+        "stories": [
+          {
+            "id": "story-1",
+            "href": "/products/puyma-tshirt",
+            "image": "/stories/drop-01.jpg",
+            "title": "DROP 01",
+            "button": "Shop Now",
+            "duration": 5000,
+            "subtitle": "Known Strangers Latest Collection"
+          },
+          {
+            "id": "story-2",
+            "href": "/about-us",
+            "image": "/stories/drop-video.mp4",
+            "title": "DROP 02",
+            "button": "Watch Video",
+            "duration": 8000,
+            "subtitle": "Known Strangers Behind The Scenes"
+          }
+        ],
+        "policies": {
+          "terms": "All products sold on Known Strangers are subject to availability and original manufacturing guarantees.",
+          "return": "We offer a 7-day hassle-free exchange policy for sizing issues or defective items.",
+          "privacy": "Your privacy is paramount to us. We store minimal user data required for order fulfillment.",
+          "shipping": "Orders are dispatched within 24–48 business hours. Free express shipping across India on orders over ₹1,999."
+        },
+        "aboutPage": {
+          "title": "About Us",
+          "subtitle": "Our Brand",
+          "section1Text": "Known Strangers is a premium streetwear label born from the belief that every unforgettable story begins with someone the world doesn't know yet.",
+          "section1Title": "Known Strangers",
+          "philosophyText": "Everyone begins as a stranger. Before success. Before recognition. Before anyone knows your name.",
+          "philosophyTitle": "Our Philosophy"
+        },
+        "announcements": [
+          {
+            "id": "ann-1",
+            "text": "FREE SHIPPING ACROSS INDIA ON ALL ORDERS",
+            "active": true
+          },
+          {
+            "id": "ann-2",
+            "text": "NEW DROP 01 LIVE NOW - LIMITED QUANTITIES",
+            "active": true
+          }
+        ],
+        "homepageSections": [
+          {
+            "id": "hero",
+            "name": "Hero Banner",
+            "enabled": true
+          },
+          {
+            "id": "latestDrop",
+            "name": "Latest Drop",
+            "enabled": true
+          },
+          {
+            "id": "featuredCarousel",
+            "name": "Featured Carousel",
+            "enabled": true
+          },
+          {
+            "id": "products",
+            "name": "Product Grid",
+            "enabled": true
+          },
+          {
+            "id": "terms",
+            "name": "Brand Statement",
+            "enabled": true
+          }
+        ]
+      },
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    }
+  ],
+  "product_variants": [
+    {
+      "id": "9929a515-4efe-4fe9-9901-b8c1ba1c5583",
+      "product_id": "091dddf0-3d17-4bbc-93fa-ccec31c1c917",
+      "size": "XXXL",
+      "sku": null,
+      "option_values": {},
+      "price": null,
+      "compare_at_price": null,
+      "is_active": true,
+      "position": 9,
+      "created_at": "2026-08-30T10:26:12.440Z",
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "74ff6133-f39e-4a42-8463-c09f23810102",
+      "product_id": "091dddf0-3d17-4bbc-93fa-ccec31c1c917",
+      "size": "XXL",
+      "sku": null,
+      "option_values": {},
+      "price": null,
+      "compare_at_price": null,
+      "is_active": true,
+      "position": 8,
+      "created_at": "2026-08-30T10:26:12.440Z",
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "a05efb30-fea1-4707-8632-7d334b90955b",
+      "product_id": "091dddf0-3d17-4bbc-93fa-ccec31c1c917",
+      "size": "XL",
+      "sku": null,
+      "option_values": {},
+      "price": null,
+      "compare_at_price": null,
+      "is_active": true,
+      "position": 7,
+      "created_at": "2026-08-30T10:26:12.440Z",
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "ad0cb218-6c46-466c-b17d-dba7e1a76ad1",
+      "product_id": "091dddf0-3d17-4bbc-93fa-ccec31c1c917",
+      "size": "L",
+      "sku": null,
+      "option_values": {},
+      "price": null,
+      "compare_at_price": null,
+      "is_active": true,
+      "position": 6,
+      "created_at": "2026-08-30T10:26:12.440Z",
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "964cf7ed-6e4a-4f6c-84a4-c5a3d2aee0dc",
+      "product_id": "091dddf0-3d17-4bbc-93fa-ccec31c1c917",
+      "size": "M",
+      "sku": null,
+      "option_values": {},
+      "price": null,
+      "compare_at_price": null,
+      "is_active": true,
+      "position": 5,
+      "created_at": "2026-08-30T10:26:12.440Z",
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "c56a0f9a-cdc4-4ae9-a1b6-4d5f01b0858a",
+      "product_id": "091dddf0-3d17-4bbc-93fa-ccec31c1c917",
+      "size": "S",
+      "sku": null,
+      "option_values": {},
+      "price": null,
+      "compare_at_price": null,
+      "is_active": true,
+      "position": 4,
+      "created_at": "2026-08-30T10:26:12.440Z",
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "d2a31bc6-af34-481c-b23c-3a8a5a8e944f",
+      "product_id": "091dddf0-3d17-4bbc-93fa-ccec31c1c917",
+      "size": "XS",
+      "sku": null,
+      "option_values": {},
+      "price": null,
+      "compare_at_price": null,
+      "is_active": true,
+      "position": 3,
+      "created_at": "2026-08-30T10:26:12.440Z",
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "910783b2-9e59-45d7-9b4c-049f18809503",
+      "product_id": "091dddf0-3d17-4bbc-93fa-ccec31c1c917",
+      "size": "XXS",
+      "sku": null,
+      "option_values": {},
+      "price": null,
+      "compare_at_price": null,
+      "is_active": true,
+      "position": 2,
+      "created_at": "2026-08-30T10:26:12.440Z",
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "c64f1b27-7b34-4eb1-a4f4-51ffe36d8158",
+      "product_id": "091dddf0-3d17-4bbc-93fa-ccec31c1c917",
+      "size": "XXXS",
+      "sku": null,
+      "option_values": {},
+      "price": null,
+      "compare_at_price": null,
+      "is_active": true,
+      "position": 1,
+      "created_at": "2026-08-30T10:26:12.440Z",
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "7b9b1e15-5c1a-4e28-b488-b6287d158210",
+      "product_id": "ccc97629-7e67-42bb-996a-243eff107f44",
+      "size": "L",
+      "sku": null,
+      "option_values": {},
+      "price": null,
+      "compare_at_price": null,
+      "is_active": true,
+      "position": 3,
+      "created_at": "2026-08-30T10:26:12.440Z",
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "bc6438a4-01ba-4793-a528-40fb4bf4d219",
+      "product_id": "ccc97629-7e67-42bb-996a-243eff107f44",
+      "size": "M",
+      "sku": null,
+      "option_values": {},
+      "price": null,
+      "compare_at_price": null,
+      "is_active": true,
+      "position": 2,
+      "created_at": "2026-08-30T10:26:12.440Z",
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "2f760dd7-a3ed-4050-a5e6-10a8c1025f45",
+      "product_id": "ccc97629-7e67-42bb-996a-243eff107f44",
+      "size": "S",
+      "sku": null,
+      "option_values": {},
+      "price": null,
+      "compare_at_price": null,
+      "is_active": true,
+      "position": 1,
+      "created_at": "2026-08-30T10:26:12.440Z",
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "c19f513f-cacc-4073-8f1d-90638440622d",
+      "product_id": "c416882d-8273-4c71-9516-73495de14101",
+      "size": "L",
+      "sku": null,
+      "option_values": {},
+      "price": null,
+      "compare_at_price": null,
+      "is_active": true,
+      "position": 3,
+      "created_at": "2026-08-30T10:26:12.440Z",
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "31026884-4f20-43ba-8a10-474df61d41bf",
+      "product_id": "c416882d-8273-4c71-9516-73495de14101",
+      "size": "M",
+      "sku": null,
+      "option_values": {},
+      "price": null,
+      "compare_at_price": null,
+      "is_active": true,
+      "position": 2,
+      "created_at": "2026-08-30T10:26:12.440Z",
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "67acee00-36ce-428a-be45-1bb57c94f197",
+      "product_id": "c416882d-8273-4c71-9516-73495de14101",
+      "size": "S",
+      "sku": null,
+      "option_values": {},
+      "price": null,
+      "compare_at_price": null,
+      "is_active": true,
+      "position": 1,
+      "created_at": "2026-08-30T10:26:12.440Z",
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    }
+  ],
+  "inventory": [
+    {
+      "id": "92e96220-a819-46ae-940b-61e561feea8e",
+      "variant_id": "9929a515-4efe-4fe9-9901-b8c1ba1c5583",
+      "on_hand": 0,
+      "reserved": 0,
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "0f4de3c5-fbac-4263-8418-09d06221ba12",
+      "variant_id": "74ff6133-f39e-4a42-8463-c09f23810102",
+      "on_hand": 1,
+      "reserved": 0,
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "c9de59fc-fceb-43de-8d28-06e04283ff45",
+      "variant_id": "a05efb30-fea1-4707-8632-7d334b90955b",
+      "on_hand": 1,
+      "reserved": 0,
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "839b29b6-7880-45f5-b325-a3022a3b5196",
+      "variant_id": "ad0cb218-6c46-466c-b17d-dba7e1a76ad1",
+      "on_hand": 2,
+      "reserved": 0,
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "cb8e4106-90e8-4c3e-bffe-4a4915b988bf",
+      "variant_id": "964cf7ed-6e4a-4f6c-84a4-c5a3d2aee0dc",
+      "on_hand": 2,
+      "reserved": 0,
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "5108bf7b-d9b0-4db9-a516-f660c0ee5b87",
+      "variant_id": "c56a0f9a-cdc4-4ae9-a1b6-4d5f01b0858a",
+      "on_hand": 3,
+      "reserved": 0,
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "c5a369eb-4187-4f73-8d67-3abb9f236381",
+      "variant_id": "d2a31bc6-af34-481c-b23c-3a8a5a8e944f",
+      "on_hand": 2,
+      "reserved": 0,
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "0fb388af-e3d0-4ada-b4a8-7810c50121ee",
+      "variant_id": "910783b2-9e59-45d7-9b4c-049f18809503",
+      "on_hand": 2,
+      "reserved": 0,
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "e6260b87-73d7-496d-bb7f-15916f162978",
+      "variant_id": "c64f1b27-7b34-4eb1-a4f4-51ffe36d8158",
+      "on_hand": 2,
+      "reserved": 0,
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "ad42ef75-e5a6-483e-a65a-ed42d8801911",
+      "variant_id": "7b9b1e15-5c1a-4e28-b488-b6287d158210",
+      "on_hand": 3,
+      "reserved": 0,
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "bbbe80fa-c45b-406e-bb04-c55e8da6a55a",
+      "variant_id": "bc6438a4-01ba-4793-a528-40fb4bf4d219",
+      "on_hand": 4,
+      "reserved": 0,
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "6fdd7ba0-20c7-424b-b43a-d87140ffb291",
+      "variant_id": "2f760dd7-a3ed-4050-a5e6-10a8c1025f45",
+      "on_hand": 3,
+      "reserved": 0,
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "6b1e5865-7293-4a8a-ae91-9011a8bddd57",
+      "variant_id": "c19f513f-cacc-4073-8f1d-90638440622d",
+      "on_hand": 0,
+      "reserved": 0,
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "18dfb3f0-53fd-41a6-8792-0aaed979fc09",
+      "variant_id": "31026884-4f20-43ba-8a10-474df61d41bf",
+      "on_hand": 0,
+      "reserved": 0,
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    },
+    {
+      "id": "e16a40b6-0bf4-40d3-ab70-d8a182200695",
+      "variant_id": "67acee00-36ce-428a-be45-1bb57c94f197",
+      "on_hand": 0,
+      "reserved": 0,
+      "updated_at": "2026-08-30T10:26:12.440Z"
+    }
+  ],
+  "profiles": [],
+  "admin_users": [],
+  "wishlists": [],
+  "wishlist_items": [],
+  "cart_items": [],
+  "coupon_usage": []
+}

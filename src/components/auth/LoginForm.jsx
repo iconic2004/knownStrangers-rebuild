@@ -2,57 +2,52 @@
 
 import { useState } from "react";
 
-export default function LoginForm({
-  email,
-  setEmail,
-  showOTP,
-  setShowOTP,
-}) {
+export default function LoginForm({ email, setEmail, setShowOTP }) {
   const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
 
   const handleGetOTP = async (e) => {
     e.preventDefault();
+    setError("");
 
-    if (!email.trim()) {
-      alert("Please enter your email.");
+    const trimmed = email.trim();
+
+    if (!trimmed) {
+      setError("Please enter your email.");
       return;
     }
 
-    const emailRegex =
-      /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-    if (!emailRegex.test(email)) {
-      alert("Please enter a valid email.");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmed)) {
+      setError("Please enter a valid email.");
       return;
     }
 
     setLoading(true);
 
-    // Fake Loading
-    setTimeout(() => {
-      setLoading(false);
-      setShowOTP(true);
-    }, 1200);
+    try {
+      const res = await fetch("/api/auth/send-otp", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email: trimmed }),
+      });
 
-    /*
-      Backend Integration Later
+      const data = await res.json();
 
-      await fetch("/api/auth/send-otp",{
-          method:"POST",
-          body:JSON.stringify({email})
-      })
-
-      if(success){
-          setShowOTP(true)
+      if (!res.ok || !data.success) {
+        setError(data.error || "Could not send the code. Please try again.");
+        return;
       }
-    */
+
+      setShowOTP(true);
+    } catch {
+      setError("Network error. Check your connection and try again.");
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
-    <form
-      onSubmit={handleGetOTP}
-      className="mt-6 flex flex-col gap-2 sm:mt-8"
-    >
+    <form onSubmit={handleGetOTP} className="mt-6 flex flex-col gap-2 sm:mt-8">
       <div>
         <label className="mb-2 block text-[14px] font-medium text-black/80">
           Enter your email
@@ -62,7 +57,12 @@ export default function LoginForm({
           type="email"
           placeholder="you@example.com"
           value={email}
-          onChange={(e) => setEmail(e.target.value)}
+          onChange={(e) => {
+            setEmail(e.target.value);
+            if (error) setError("");
+          }}
+          disabled={loading}
+          aria-invalid={Boolean(error)}
           className="
             w-full
             rounded-[28px]
@@ -79,14 +79,22 @@ export default function LoginForm({
             duration-300
             focus:border-white/30
             focus:bg-white/10
+            disabled:opacity-60
           "
         />
       </div>
+
+      {error && (
+        <p role="alert" className="px-2 text-[13px] text-red-600">
+          {error}
+        </p>
+      )}
 
       <button
         type="submit"
         disabled={loading}
         className="
+          mt-2
           flex
           h-14
           items-center

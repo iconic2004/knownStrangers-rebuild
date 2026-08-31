@@ -2,68 +2,79 @@
 
 import { useState } from "react";
 
-export default function SignupForm({
-  name,
-  setName,
-  email,
-  setEmail,
-  showOTP,
-  setShowOTP,
-}) {
+export default function SignupForm({ name, setName, email, setEmail, setShowOTP }) {
   const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
 
   const handleSignup = async (e) => {
     e.preventDefault();
+    setError("");
 
-    if (!name.trim()) {
-      alert("Please enter your full name.");
+    const trimmedName = name.trim();
+    const trimmedEmail = email.trim();
+
+    if (!trimmedName) {
+      setError("Please enter your full name.");
       return;
     }
 
-    if (!email.trim()) {
-      alert("Please enter your email.");
+    if (!trimmedEmail) {
+      setError("Please enter your email.");
       return;
     }
 
-    const emailRegex =
-      /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-    if (!emailRegex.test(email)) {
-      alert("Please enter a valid email.");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(trimmedEmail)) {
+      setError("Please enter a valid email.");
       return;
     }
 
     setLoading(true);
 
-    // Temporary fake loading
-    setTimeout(() => {
-      setLoading(false);
-      setShowOTP(true);
-    }, 1200);
+    try {
+      // Only the email matters here — the name is carried through and saved
+      // on the user record once the code is verified.
+      const res = await fetch("/api/auth/send-otp", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email: trimmedEmail }),
+      });
 
-    /*
-      Backend Later
+      const data = await res.json();
 
-      await fetch("/api/auth/send-otp",{
-        method:"POST",
-        body:JSON.stringify({
-          name,
-          email,
-          type:"signup"
-        })
-      })
-
-      if(success){
-        setShowOTP(true)
+      if (!res.ok || !data.success) {
+        setError(data.error || "Could not send the code. Please try again.");
+        return;
       }
-    */
+
+      setShowOTP(true);
+    } catch {
+      setError("Network error. Check your connection and try again.");
+    } finally {
+      setLoading(false);
+    }
   };
 
+  const fieldClass = `
+    w-full
+    rounded-[28px]
+    border
+    border-black/10
+    bg-[#D7D7D7]
+    px-5
+    py-4
+    text-black
+    placeholder:text-black/20
+    placeholder:text-[14px]
+    outline-none
+    transition-all
+    duration-300
+    focus:border-white/30
+    focus:bg-white/10
+    disabled:opacity-60
+  `;
+
   return (
-    <form
-      onSubmit={handleSignup}
-      className="mt-6 flex flex-col gap-4 sm:mt-8 sm:gap-6"
-    >
+    <form onSubmit={handleSignup} className="mt-6 flex flex-col gap-4 sm:mt-8 sm:gap-6">
       {/* Full Name */}
 
       <div>
@@ -75,24 +86,12 @@ export default function SignupForm({
           type="text"
           placeholder="Enter your full name"
           value={name}
-          onChange={(e) => setName(e.target.value)}
-          className="
-            w-full
-            rounded-[28px]
-            border
-            border-black/10
-            bg-[#D7D7D7]
-            px-5
-            py-4
-            text-black
-            placeholder:text-black/20
-            placeholder:text-[14px]
-            outline-none
-            transition-all
-            duration-300
-            focus:border-white/30
-            focus:bg-white/10
-          "
+          onChange={(e) => {
+            setName(e.target.value);
+            if (error) setError("");
+          }}
+          disabled={loading}
+          className={fieldClass}
         />
       </div>
 
@@ -107,28 +106,20 @@ export default function SignupForm({
           type="email"
           placeholder="you@example.com"
           value={email}
-          onChange={(e) => setEmail(e.target.value)}
-          className="
-            w-full
-            rounded-[28px]
-            border
-            border-black/10
-            bg-[#D7D7D7]
-            px-5
-            py-4
-            text-black
-            placeholder:text-black/20
-             placeholder:text-[14px]
-            outline-none
-            transition-all
-            duration-300
-            focus:border-white/30
-            focus:bg-white/10
-          "
+          onChange={(e) => {
+            setEmail(e.target.value);
+            if (error) setError("");
+          }}
+          disabled={loading}
+          className={fieldClass}
         />
       </div>
 
-      {/* Button */}
+      {error && (
+        <p role="alert" className="px-2 text-[13px] text-red-600">
+          {error}
+        </p>
+      )}
 
       <button
         type="submit"

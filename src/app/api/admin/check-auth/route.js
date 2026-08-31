@@ -1,11 +1,8 @@
 import { NextResponse } from "next/server";
-import { cookies } from "next/headers";
+import { isAdmin } from "@/lib/auth";
 
 export async function GET() {
-  const cookieStore = await cookies();
-  const token = cookieStore.get("ks_admin_token")?.value;
-
-  if (token === "authenticated_session_ks_991823") {
+  if (await isAdmin()) {
     return NextResponse.json({ authenticated: true });
   }
 

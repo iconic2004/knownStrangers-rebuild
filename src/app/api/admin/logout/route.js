@@ -1,8 +1,7 @@
 import { NextResponse } from "next/server";
-import { cookies } from "next/headers";
+import { clearAdminCookie } from "@/lib/auth";
 
 export async function POST() {
-  const cookieStore = await cookies();
-  cookieStore.delete("ks_admin_token");
-  return NextResponse.json({ success: true, message: "Logged out successfully" });
+  await clearAdminCookie();
+  return NextResponse.json({ success: true });
 }

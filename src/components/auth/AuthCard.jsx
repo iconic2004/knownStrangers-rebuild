@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useRouter } from "next/navigation";
 import ToggleTabs from "./ToggleTabs";
 import LoginForm from "./LoginForm";
 import SignupForm from "./SignupForm";
@@ -8,32 +9,25 @@ import OTPInput from "./OTPInput";
 import useNotificationStore from "@/components/notification/notificationStore";
 
 export default function AuthCard() {
+  const router = useRouter();
+
   const [activeTab, setActiveTab] = useState("login");
-
   const [showOTP, setShowOTP] = useState(false);
-
   const [email, setEmail] = useState("");
-
   const [name, setName] = useState("");
-  
-const { showNotification } = useNotificationStore();
 
-  
+  const { showNotification } = useNotificationStore();
 
-  const handleVerify = (otp) => {
-  console.log("OTP :", otp);
+  // Called once verify-otp has succeeded and the session cookie is set.
+  const handleVerify = () => {
+    showNotification({ type: "welcome" });
 
-  showNotification({
-    type: "welcome",
-  });
-
-  setTimeout(() => {
-    window.location.href = "/profile";
-  }, 2500);
-};
-
-  const handleResend = () => {
-    console.log("Resend OTP");
+    setTimeout(() => {
+      // refresh() so server components re-render with the new session
+      // before the account page reads it.
+      router.refresh();
+      router.push("/account");
+    }, 1800);
   };
 
   return (
@@ -94,7 +88,6 @@ const { showNotification } = useNotificationStore();
             <LoginForm
               email={email}
               setEmail={setEmail}
-              showOTP={showOTP}
               setShowOTP={setShowOTP}
             />
           ) : (
@@ -103,16 +96,24 @@ const { showNotification } = useNotificationStore();
               setName={setName}
               email={email}
               setEmail={setEmail}
-              showOTP={showOTP}
               setShowOTP={setShowOTP}
             />
           )
         ) : (
-          <OTPInput
-            email={email}
-            onVerify={handleVerify}
-            onResend={handleResend}
-          />
+          <>
+            <OTPInput
+              email={email}
+              name={activeTab === "signup" ? name : null}
+              onVerify={handleVerify}
+            />
+
+            <button
+              onClick={() => setShowOTP(false)}
+              className="mt-4 w-full text-center text-[12px] text-black/50 underline"
+            >
+              Use a different email
+            </button>
+          </>
         )}
       </div>
     </div>
